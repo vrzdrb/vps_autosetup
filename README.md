@@ -1,5 +1,5 @@
 # VPS autosetup
-<img width="652" height="446" alt="preview" src="https://github.com/user-attachments/assets/48755c3a-edfd-4e06-8e39-84903baa6640" />
+<img width="664" height="631" alt="preview" src="https://github.com/user-attachments/assets/14a78663-ab45-4904-b58d-f9022304bfa4" />
 
 Скрипт позволяет быстро произвести базовую настройку VPS-сервера:
 - Установить минимальный набор программ (sudo mc ufw micro htop jq);
