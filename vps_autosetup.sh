@@ -83,7 +83,7 @@ read -r
 install_base_software() {
 echo -e "${CYAN}Установка базового ПО...${NC}"
 apt update
-apt install -y tmux mc ufw htop jq sudo
+apt install -y tmux mc ufw htop jq sudo cron
 
 # ==========================================
 # Настройка tmux (Системный буфер обмена и хоткеи)
