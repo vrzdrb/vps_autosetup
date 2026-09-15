@@ -26,5 +26,5 @@
 ```bash
 curl -o vps_autosetup.sh https://raw.githubusercontent.com/vrzdrb/vps_autosetup/main/vps_autosetup.sh
 chmod +x vps_autosetup.sh
-./vps_autosetup.sh
+sudon./vps_autosetup.sh
 ```
